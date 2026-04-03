@@ -1,0 +1,8 @@
+{
+  "crons": [
+    {
+      "path": "/api/cron/daily-outstanding",
+      "schedule": "0 8 * * *"
+    }
+  ]
+}
